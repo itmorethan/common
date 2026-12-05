@@ -13,11 +13,6 @@ import org.springframework.context.annotation.Primary
 import org.springframework.jdbc.datasource.LazyConnectionDataSourceProxy
 import javax.sql.DataSource
 
-/**
- * Two connection pools, `spring.datasource.master` and `spring.datasource.slave` (properties of Hikari), and a
- * primary data source that routes by [ReadOnlyDataAccess] and [WriteDataAccess]. Without the slave pool the replica
- * reads go to the master.
- */
 @AutoConfiguration(beforeName = ["org.springframework.boot.jdbc.autoconfigure.DataSourceAutoConfiguration"])
 @ConditionalOnClass(
     name = [

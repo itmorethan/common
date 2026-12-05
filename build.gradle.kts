@@ -12,7 +12,6 @@ repositories {
 }
 
 dependencies {
-    // Spring is provided by the service: the library follows the Spring Boot version of the service.
     val springBoot = platform(libs.spring.boot.dependencies)
     compileOnly(springBoot)
     compileOnly(libs.bundles.spring.provided)
