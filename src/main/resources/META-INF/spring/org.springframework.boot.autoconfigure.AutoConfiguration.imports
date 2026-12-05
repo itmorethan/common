@@ -1,0 +1,3 @@
+ru.ifmo.se.common.datasource.DataSourceRoutingAutoConfiguration
+ru.ifmo.se.common.security.SecurityAspectAutoConfiguration
+ru.ifmo.se.common.security.jwt.AccessTokenAutoConfiguration
